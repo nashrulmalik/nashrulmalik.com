@@ -35,6 +35,7 @@ const translations: Record<string, string> = {
 	'AI PROJECT': 'مشروع ذكاء اصطناعي',
 	'2026 · Work in progress': '2026 · قيد التطوير',
 	'Open-source React components that help people understand, check and correct what an AI agent is doing, in English, Indonesian and Arabic. Accessibility and right-to-left layout are part of the design from the start.': 'مكونات React مفتوحة المصدر تساعد الناس على فهم ما يفعله وكيل الذكاء الاصطناعي ومراجعته وتصحيحه، بالإنجليزية والإندونيسية والعربية. إمكانية الوصول والتخطيط من اليمين إلى اليسار جزء من التصميم منذ البداية.',
+	'Try the demo': 'جرّب العرض التجريبي',
 	'Explore the components': 'استكشف المكونات',
 	'View on GitHub': 'عرض على GitHub',
 	'2019–Present': '2019 – حتى الآن', 'UI/UX Designer': 'مصمم واجهات وتجربة المستخدم', 'eSense Software · Remote': 'eSense Software · عن بُعد',
